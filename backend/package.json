@@ -1,0 +1,21 @@
+{
+  "name": "rideflow-backend",
+  "version": "1.0.0",
+  "description": "RideFlow Cab Booking API - Express, Socket.IO & SQLite",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/db/seed.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "socket.io": "^4.8.1",
+    "stripe": "^17.7.0"
+  }
+}
