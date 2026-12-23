@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "RideFlow Cab Booking API - Express, Socket.IO & SQLite",
   "main": "src/server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
   "scripts": {
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
